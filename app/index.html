@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Germany in Numbers — National Statistics Portal</title>
+<meta name="description" content="Germany in verified figures: population, GDP, industry, foreign trade, the Länder and the Energiewende. Real numbers with sources and years.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="home">
+<div class="tricolour" aria-hidden="true"><span></span><span></span><span></span></div>
+<header class="site-head">
+  <div class="wrap">
+    <p class="brand"><a href="index.html">Germany in Numbers <small>Deutschland in Zahlen · Independent statistics portal</small></a></p>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="index.html" data-nav="home">Home</a>
+      <a href="population.html" data-nav="population">Population</a>
+      <a href="economy.html" data-nav="economy">Economy</a>
+      <a href="regions.html" data-nav="regions">Länder &amp; Energy</a>
+      <a href="data.html" data-nav="data">Data &amp; Sources</a>
+    </nav>
+    <p class="head-note">Independent, non-official portal. Every figure names its source and year — see <a href="data.html" style="color:#e9a319">Data &amp; Sources</a>.</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="page-head">
+    <p class="eyebrow">Federal Republic of Germany · Reference year 2024</p>
+    <h1>Germany in numbers: Europe's largest economy, in transition</h1>
+    <p>83.6 million people, a €4,387 billion economy and an energy system halfway through its great switch — from coal and nuclear to wind and sun. All figures below are real, published statistics with their sources.</p>
+  </div>
+
+  <!-- KPI grid: the dashboard above the fold -->
+  <section class="kpi-grid" aria-label="Key indicators">
+    <div class="kpi featured">
+      <div class="k-label">Population</div>
+      <div class="k-value">83.6m</div>
+      <div class="k-detail">31 December 2024</div>
+      <div class="k-source">Source: Destatis, 2024</div>
+    </div>
+    <div class="kpi">
+      <div class="k-label">Gross domestic product</div>
+      <div class="k-value">€4,387bn</div>
+      <div class="k-detail">Nominal, 2024 · real growth 0.0%</div>
+      <div class="k-source">Source: Destatis (revised series), 2024</div>
+    </div>
+    <div class="kpi">
+      <div class="k-label">Exports of goods</div>
+      <div class="k-value">€1,560bn</div>
+      <div class="k-detail">2024 · −1.0% on 2023 · surplus €241bn</div>
+      <div class="k-source">Source: Destatis, 2024</div>
+    </div>
+    <div class="kpi">
+      <div class="k-label">Renewables in electricity</div>
+      <div class="k-value">54.4%</div>
+      <div class="k-detail">Of gross electricity consumption, 2024</div>
+      <div class="k-source">Source: AGEE-Stat / BMWK, 2024</div>
+    </div>
+  </section>
+
+  <div class="grid-2">
+    <!-- Hero chart with metric switcher -->
+    <section class="panel" aria-label="Headline chart">
+      <h2 id="hero-title">Three stories in one country</h2>
+      <p class="sub">Switch the chart to see population, the economy or the energy transition.</p>
+      <div class="switcher" role="group" aria-label="Choose chart">
+        <button type="button" data-hero="population" class="active">Population trend</button>
+        <button type="button" data-hero="gdp">GDP trend</button>
+        <button type="button" data-hero="renewables">Renewables share</button>
+      </div>
+      <div class="chart-box" id="hero-chart"></div>
+      <p class="chart-cap" id="hero-caption">Population grew from 82.17m (2016) to 83.58m (2025).</p>
+    </section>
+
+    <!-- At a glance -->
+    <aside class="panel" aria-label="At a glance">
+      <h2>At a glance</h2>
+      <p class="sub">The figures that define Germany in 2024.</p>
+      <ul class="fact-list">
+        <li><b>Wind is the No. 1 power source.</b> Wind turbines generated 136.4 TWh in 2024 — 33% of net public electricity (Fraunhofer ISE).</li>
+        <li><b>2024 was the first full year without nuclear power</b> since 1962, after the last plants closed in April 2023.</li>
+        <li><b>North Rhine-Westphalia is the biggest Land:</b> 18.0 million people, 21.6% of Germany, and the largest regional economy at €880bn.</li>
+        <li><b>Germany sells cars to the world:</b> motor vehicles and parts were the top export group at €262bn in 2024.</li>
+        <li><b>The United States is the top trading partner</b> (exports + imports €252.8bn); China is the largest source of imports (€156.3bn).</li>
+        <li><b>Life expectancy:</b> 83.2 years for women, 78.5 for men (2024, Destatis).</li>
+      </ul>
+      <p style="margin:14px 0 0"><a class="btn" href="population.html">Explore the population →</a></p>
+    </aside>
+  </div>
+
+  <!-- Second KPI strip: labour, age, industry, living standards -->
+  <section class="kpi-grid" aria-label="More key indicators">
+    <div class="kpi">
+      <div class="k-label">Registered unemployment</div>
+      <div class="k-value">6.0%</div>
+      <div class="k-detail">2.79 million people, 2024 average</div>
+      <div class="k-source">Source: Federal Employment Agency, 2024</div>
+    </div>
+    <div class="kpi">
+      <div class="k-label">Median age</div>
+      <div class="k-value">46.3 yrs</div>
+      <div class="k-detail">23.2% of people are aged 65+</div>
+      <div class="k-source">Source: UN World Population Prospects, 2024</div>
+    </div>
+    <div class="kpi">
+      <div class="k-label">Manufacturing share</div>
+      <div class="k-value">19.7%</div>
+      <div class="k-detail">Of gross value added, 2024</div>
+      <div class="k-source">Source: Destatis, 2024</div>
+    </div>
+    <div class="kpi">
+      <div class="k-label">GDP per capita</div>
+      <div class="k-value">€52,528</div>
+      <div class="k-detail">Nominal, 2024 · 3rd largest economy in the world</div>
+      <div class="k-source">Source: Destatis, 2024</div>
+    </div>
+  </section>
+
+  <div class="grid-3">
+    <section class="panel">
+      <h2>Population</h2>
+      <p class="sub">An ageing, growing country: 83.6m people, median age 46.3.</p>
+      <p>Population rose every year from 2016 to 2025, and one person in four is now over 64. The age pyramid and the full Länder ranking are on the Population page.</p>
+      <p><a href="population.html">Population, age &amp; Länder →</a></p>
+    </section>
+    <section class="panel">
+      <h2>Economy</h2>
+      <p class="sub">€4,387bn of output — and two flat years in a row.</p>
+      <p>Real GDP was unchanged in 2024 (0.0%) after falling 1.0% in 2023. Manufacturing still produces 19.7% of gross value added, far above the EU average.</p>
+      <p><a href="economy.html">GDP, industry &amp; trade →</a></p>
+    </section>
+    <section class="panel">
+      <h2>Länder &amp; Energy</h2>
+      <p class="sub">16 Länder, one Energiewende.</p>
+      <p>Renewables covered 54.4% of electricity use in 2024 on the way to at least 80% by 2030. Compare all 16 Länder — population, share and GDP — in a sortable table.</p>
+      <p><a href="regions.html">Länder &amp; energy mix →</a></p>
+    </section>
+  </div>
+
+  <section class="panel">
+    <h2>How to read this site</h2>
+    <p>Every number on this portal is a real, published figure. Each chart and table names its source institution and reference year, and the <a href="data.html">Data &amp; Sources</a> page lists all twelve sources, explains the methods (including the 2022 census revision and the 2026 GDP revision), and shows which figures are estimates. Nothing here is invented, and nothing is copied from any official statistics office's design.</p>
+    <p><button type="button" class="btn ghost" data-copy="Germany in Numbers — Germany, 2024: population 83.6m (Destatis); GDP €4,387bn (Destatis, revised series); renewables 54.4% of gross electricity consumption (AGEE-Stat).">Copy citation</button></p>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <span>Germany in Numbers — an independent statistics portal. Not affiliated with Destatis or any government body.</span>
+    <span>Figures: 2024 unless stated · <a href="data.html">Sources &amp; methodology</a></span>
+  </div>
+</footer>
+
+<script src="data.js"></script>
+<script src="charts.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

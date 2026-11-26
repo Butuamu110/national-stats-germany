@@ -1,0 +1,181 @@
+/* Germany in Numbers — Variant A: dense dashboard.
+   System font stack only. No external resources. */
+
+:root {
+  --paper: #f6f4ef;
+  --panel: #ffffff;
+  --ink: #12212b;
+  --muted: #5c6b76;
+  --line: #dfe5e3;
+  --pine: #14524a;
+  --pine-dark: #0c3833;
+  --amber: #e9a319;
+  --amber-soft: #fdf3d7;
+  --green: #2e7d5b;
+  --red: #c0392b;
+  --slate: #7d94a6;
+  --radius: 12px;
+  --shadow: 0 1px 3px rgba(18, 33, 43, 0.10), 0 4px 14px rgba(18, 33, 43, 0.06);
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.55;
+}
+
+/* Thin black–red–gold rule: a quiet nod to the flag, drawn as CSS. */
+.tricolour { display: flex; height: 4px; }
+.tricolour span { flex: 1; }
+.tricolour span:nth-child(1) { background: #111111; }
+.tricolour span:nth-child(2) { background: #c8102e; }
+.tricolour span:nth-child(3) { background: #f5b301; }
+
+.wrap { max-width: 1160px; margin: 0 auto; padding: 0 20px; }
+
+a { color: var(--pine); }
+a:hover { color: var(--pine-dark); }
+
+/* ---- Header ---- */
+.site-head {
+  background: var(--pine-dark);
+  color: #fff;
+  padding: 18px 0 0;
+}
+.site-head .wrap { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 28px; }
+.brand { margin: 0; font-size: 26px; letter-spacing: 0.04em; font-weight: 800; }
+.brand small { display: block; font-size: 12px; font-weight: 600; letter-spacing: 0.22em; text-transform: uppercase; color: var(--amber); }
+.brand a { color: #fff; text-decoration: none; }
+.site-nav { display: flex; flex-wrap: wrap; gap: 4px; margin-left: auto; padding-bottom: 12px; }
+.site-nav a {
+  color: #cfe0da; text-decoration: none; font-weight: 600; font-size: 14.5px;
+  padding: 7px 12px; border-radius: 8px;
+}
+.site-nav a:hover { background: rgba(255, 255, 255, 0.12); color: #fff; }
+.site-nav a.active { background: var(--amber); color: #231a00; }
+.head-note { width: 100%; margin: 0; padding: 0 0 14px; color: #a9c2b8; font-size: 13.5px; }
+
+/* ---- Hero / page titles ---- */
+.page-head { padding: 26px 0 6px; }
+.page-head h1 { margin: 0 0 6px; font-size: 34px; line-height: 1.15; letter-spacing: -0.01em; }
+.page-head p { margin: 0; color: var(--muted); max-width: 760px; }
+.eyebrow {
+  margin: 0 0 8px; font-size: 12px; font-weight: 700; letter-spacing: 0.18em;
+  text-transform: uppercase; color: var(--pine);
+}
+
+/* ---- KPI grid (dense dashboard) ---- */
+.kpi-grid {
+  display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px;
+  margin: 20px 0;
+}
+.kpi {
+  background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius);
+  padding: 14px 16px 12px; box-shadow: var(--shadow);
+}
+.kpi .k-label { font-size: 12px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.kpi .k-value { font-size: 30px; font-weight: 800; color: var(--pine); line-height: 1.15; margin: 4px 0 2px; font-variant-numeric: tabular-nums; }
+.kpi .k-detail { font-size: 13px; color: var(--muted); }
+.kpi .k-source { font-size: 11.5px; color: var(--slate); margin-top: 6px; }
+.kpi.featured { background: var(--pine-dark); border-color: var(--pine-dark); }
+.kpi.featured .k-label { color: var(--amber); }
+.kpi.featured .k-value { color: #fff; }
+.kpi.featured .k-detail, .kpi.featured .k-source { color: #b9cec4; }
+
+/* ---- Panels & grids ---- */
+.panel {
+  background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius);
+  box-shadow: var(--shadow); padding: 18px 20px; margin: 0 0 18px;
+}
+.panel h2 { margin: 0 0 4px; font-size: 20px; }
+.panel h3 { margin: 0 0 4px; font-size: 17px; }
+.panel .sub { color: var(--muted); font-size: 13.5px; margin: 0 0 12px; }
+.grid-2 { display: grid; grid-template-columns: 1.65fr 1fr; gap: 18px; align-items: start; }
+.grid-2-even { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; align-items: start; }
+.grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; align-items: start; }
+
+.chart-box svg { width: 100%; height: auto; display: block; }
+.chart-cap { font-size: 13px; color: var(--muted); margin: 10px 0 0; }
+.source-line { font-size: 12.5px; color: var(--slate); margin: 8px 0 0; }
+
+/* ---- Tabs & switchers ---- */
+.tabs { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 14px; }
+.tabs button, .switcher button {
+  font: inherit; font-size: 13.5px; font-weight: 700; cursor: pointer;
+  background: #eef1ee; color: var(--ink); border: 1px solid var(--line);
+  border-radius: 999px; padding: 7px 14px;
+}
+.tabs button:hover, .switcher button:hover { background: #e2e8e4; }
+.tabs button.active, .switcher button.active { background: var(--pine); border-color: var(--pine); color: #fff; }
+.switcher { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 12px; }
+
+/* ---- Tables ---- */
+table { width: 100%; border-collapse: collapse; font-size: 14.5px; }
+th, td { padding: 9px 10px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+th { font-size: 12px; letter-spacing: 0.07em; text-transform: uppercase; color: var(--muted); }
+td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+table.sortable th[data-sort] { cursor: pointer; }
+table.sortable th[data-sort]:hover { color: var(--pine); }
+table.sortable th.sorted { color: var(--pine); }
+table.sortable th[data-sort]::after { content: " ↕"; color: var(--slate); font-size: 11px; }
+table.sortable th[data-dir="asc"]::after { content: " ↑"; color: var(--pine); }
+table.sortable th[data-dir="desc"]::after { content: " ↓"; color: var(--pine); }
+tbody tr:hover { background: #f4f7f5; }
+.muted { color: var(--muted); font-size: 13px; }
+
+/* ---- Filters ---- */
+.filters { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin: 0 0 14px; }
+.filters label { font-size: 13.5px; font-weight: 700; }
+.filters select, .filters input[type="search"] {
+  font: inherit; font-size: 14px; padding: 8px 10px;
+  border: 1px solid var(--line); border-radius: 8px; background: #fff; color: var(--ink);
+}
+.filters input[type="search"] { min-width: 220px; }
+.count-line { font-size: 13px; color: var(--muted); margin: 10px 0 0; }
+
+/* ---- Fact list / milestones ---- */
+.fact-list { margin: 0; padding: 0; list-style: none; }
+.fact-list li { padding: 10px 0; border-bottom: 1px solid var(--line); font-size: 14.5px; }
+.fact-list li:last-child { border-bottom: 0; }
+.fact-list b { color: var(--pine); }
+.milestones { margin: 0; padding: 0; list-style: none; }
+.milestones li { display: grid; grid-template-columns: 64px 1fr; gap: 12px; padding: 9px 0; border-bottom: 1px solid var(--line); font-size: 14.5px; }
+.milestones li:last-child { border-bottom: 0; }
+.milestones .yr { font-weight: 800; color: var(--pine); font-variant-numeric: tabular-nums; }
+
+/* ---- Legend ---- */
+.legend { display: flex; flex-wrap: wrap; gap: 16px; font-size: 13px; color: var(--muted); margin: 10px 0 0; }
+.legend .sw { display: inline-block; width: 12px; height: 12px; border-radius: 3px; margin-right: 6px; vertical-align: -1px; }
+
+/* ---- Buttons ---- */
+.btn {
+  font: inherit; font-size: 14px; font-weight: 700; cursor: pointer;
+  background: var(--pine); color: #fff; border: 0; border-radius: 8px; padding: 9px 16px;
+}
+.btn:hover { background: var(--pine-dark); }
+.btn.ghost { background: #fff; color: var(--pine); border: 1px solid var(--pine); }
+
+/* ---- Footer ---- */
+.site-foot { border-top: 1px solid var(--line); margin-top: 26px; padding: 20px 0 34px; color: var(--muted); font-size: 13.5px; }
+.site-foot .wrap { display: flex; flex-wrap: wrap; gap: 6px 24px; justify-content: space-between; }
+
+/* ---- Responsive ---- */
+@media (max-width: 900px) {
+  .kpi-grid { grid-template-columns: repeat(2, 1fr); }
+  .grid-2, .grid-2-even, .grid-3 { grid-template-columns: 1fr; }
+  .page-head h1 { font-size: 28px; }
+}
+@media (max-width: 520px) {
+  .kpi-grid { grid-template-columns: 1fr 1fr; gap: 10px; }
+  .kpi .k-value { font-size: 23px; }
+  .brand { font-size: 21px; }
+  .site-nav a { padding: 6px 9px; font-size: 13.5px; }
+  .panel { padding: 14px; }
+  th, td { padding: 8px 6px; font-size: 13.5px; }
+  .filters input[type="search"] { min-width: 0; flex: 1; }
+}

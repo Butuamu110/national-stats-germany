@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Economy — Germany in Numbers</title>
+<meta name="description" content="Germany's economy in 2024: GDP €4,387 billion, real growth 0.0%, manufacturing 19.7% of value added, exports €1,560 billion and 6.0% unemployment.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="economy">
+<div class="tricolour" aria-hidden="true"><span></span><span></span><span></span></div>
+<header class="site-head">
+  <div class="wrap">
+    <p class="brand"><a href="index.html">Germany in Numbers <small>Deutschland in Zahlen · Independent statistics portal</small></a></p>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="index.html" data-nav="home">Home</a>
+      <a href="population.html" data-nav="population">Population</a>
+      <a href="economy.html" data-nav="economy">Economy</a>
+      <a href="regions.html" data-nav="regions">Länder &amp; Energy</a>
+      <a href="data.html" data-nav="data">Data &amp; Sources</a>
+    </nav>
+    <p class="head-note">Independent, non-official portal. Every figure names its source and year — see <a href="data.html" style="color:#e9a319">Data &amp; Sources</a>.</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="page-head">
+    <p class="eyebrow">Economy · Destatis national accounts</p>
+    <h1>Economy: the world's third-largest, standing still</h1>
+    <p>Germany's GDP was €4,387 billion in 2024 — the third-largest economy in the world and about a quarter of the EU's output. But in real terms it did not grow at all (0.0%), after shrinking 1.0% in 2023. Two flat years, an export engine under strain, and an industrial base that is still unusually large.</p>
+  </div>
+
+  <section class="kpi-grid" aria-label="Economy indicators" style="grid-template-columns:repeat(4,1fr)">
+    <div class="kpi featured">
+      <div class="k-label">GDP 2024</div>
+      <div class="k-value">€4,387bn</div>
+      <div class="k-detail">Nominal · €52,528 per capita</div>
+      <div class="k-source">Source: Destatis (revised series), 2024</div>
+    </div>
+    <div class="kpi">
+      <div class="k-label">Real growth 2024</div>
+      <div class="k-value">0.0%</div>
+      <div class="k-detail">After −1.0% in 2023 · +0.2% in 2025</div>
+      <div class="k-source">Source: Destatis, 2024</div>
+    </div>
+    <div class="kpi">
+      <div class="k-label">Exports of goods</div>
+      <div class="k-value">€1,560bn</div>
+      <div class="k-detail">−1.0% on 2023 · surplus €241bn</div>
+      <div class="k-source">Source: Destatis PR 048/2025</div>
+    </div>
+    <div class="kpi">
+      <div class="k-label">Unemployment</div>
+      <div class="k-value">6.0%</div>
+      <div class="k-detail">2.79m registered · 694k vacancies</div>
+      <div class="k-source">Source: Federal Employment Agency, 2024</div>
+    </div>
+  </section>
+
+  <div class="tabs" role="tablist" aria-label="Economy views">
+    <button type="button" data-tab-group="econ" data-tab="gdp" class="active" role="tab" aria-selected="true">GDP trend</button>
+    <button type="button" data-tab-group="econ" data-tab="growth" role="tab" aria-selected="false">Real growth</button>
+    <button type="button" data-tab-group="econ" data-tab="sectors" role="tab" aria-selected="false">What Germany produces</button>
+  </div>
+
+  <section class="panel" data-panel-group="econ" data-panel="gdp">
+    <h2>GDP, 2021–2025</h2>
+    <p class="sub">Nominal GDP in billion euro. The nominal figure keeps rising with prices even while real output stands still.</p>
+    <div class="chart-box" data-chart="gdp-trend"></div>
+    <p class="source-line">Source: Destatis national accounts, revised series (via FocusEconomics / Macrobond); 2025: Destatis indicators table, September 2026. Values: 2021: €3,713bn · 2022: €4,011bn · 2023: €4,255bn · 2024: €4,387bn · 2025: €4,530bn.</p>
+  </section>
+
+  <section class="panel" data-panel-group="econ" data-panel="growth" hidden>
+    <h2>Real GDP growth, 2021–2025</h2>
+    <p class="sub">Percent change on the previous year, price-adjusted. The 2021 rebound (+4.0%) was followed by two weak years.</p>
+    <div class="chart-box" data-chart="gdp-growth"></div>
+    <p class="source-line">Source: Destatis national accounts, revised series. Values: 2021: +4.0% · 2022: +1.9% · 2023: −1.0% · 2024: 0.0% · 2025: +0.2%. The first annual estimate for 2024 (January 2025) was −0.2%; the revised series puts it at 0.0% — see Data &amp; Sources.</p>
+  </section>
+
+  <section class="panel" data-panel-group="econ" data-panel="sectors" hidden>
+    <h2>What Germany produces — shares of GDP, 2024</h2>
+    <p class="sub">Services dominate, but industry is far bigger than in most rich countries. Manufacturing alone is 19.7% of gross value added (Destatis, 2024).</p>
+    <div class="grid-2-even">
+      <div class="chart-box" data-chart="sectors"></div>
+      <div>
+        <table>
+          <thead><tr><th>Sector</th><th class="num">Share of GDP</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Services</strong></td><td class="num">64.0%</td></tr>
+            <tr><td><strong>Industry (incl. construction)</strong></td><td class="num">25.6%</td></tr>
+            <tr><td><strong>Agriculture, forestry &amp; fishing</strong></td><td class="num">0.9%</td></tr>
+          </tbody>
+        </table>
+        <p class="source-line">Source: World Bank, World Development Indicators 2024. Shares do not sum to 100%: the remainder is net taxes on products. Manufacturing value added is 18.0% of GDP on the World Bank measure and 19.7% of gross value added on the Destatis measure — different bases, both shown on the Data page.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="grid-2">
+    <section class="panel">
+      <h2>Foreign trade, 2024</h2>
+      <p class="sub">Goods trade, calendar and seasonally adjusted (Destatis PR 048/2025).</p>
+      <table>
+        <thead><tr><th>Flow</th><th class="num">Billion euro</th><th class="num">Change on 2023</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Exports</strong></td><td class="num">€1,559.7bn</td><td class="num">−1.0%</td></tr>
+          <tr><td><strong>Imports</strong></td><td class="num">€1,318.5bn</td><td class="num">−2.8%</td></tr>
+          <tr><td><strong>Trade surplus</strong></td><td class="num">€241.2bn</td><td class="num">up from €217.7bn</td></tr>
+        </tbody>
+      </table>
+      <p class="source-line">Unadjusted figures: exports €1,555.4bn, imports €1,316.3bn, surplus €239.1bn.</p>
+      <ul class="fact-list">
+        <li><b>Top export group:</b> motor vehicles &amp; parts, €262bn in 2024 (−4% on the year).</li>
+        <li><b>Top trading partner:</b> the United States — combined exports and imports of €252.8bn in 2024.</li>
+        <li><b>Largest source of imports:</b> China, €156.3bn of goods.</li>
+      </ul>
+    </section>
+    <section class="panel">
+      <h2>Labour market, 2024</h2>
+      <p class="sub">Annual averages (Federal Employment Agency / Destatis).</p>
+      <ul class="fact-list">
+        <li><b>45.8 million</b> people in employment; labour force 47.3 million.</li>
+        <li><b>2.79 million registered unemployed</b> — a rate of 6.0% of the civilian labour force (women 5.7%, men 6.2%).</li>
+        <li><b>694,000 reported job vacancies</b> on average — 67,000 fewer than in 2023.</li>
+        <li><b>34.8 million</b> employees subject to social insurance contributions (30 June 2024).</li>
+      </ul>
+      <p class="source-line">Note: the ILO unemployment rate — a different, survey-based measure — was 3.2% in 2024. This page uses the registered rate (6.0%), the headline figure in Germany.</p>
+      <p><a href="regions.html">See the Länder economies →</a></p>
+    </section>
+  </div>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <span>Germany in Numbers — an independent statistics portal. Not affiliated with Destatis or any government body.</span>
+    <span>Figures: 2024 unless stated · <a href="data.html">Sources &amp; methodology</a></span>
+  </div>
+</footer>
+
+<script src="data.js"></script>
+<script src="charts.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

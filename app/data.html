@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Data &amp; Sources — Germany in Numbers</title>
+<meta name="description" content="Every source behind Germany in Numbers: Destatis, AGEE-Stat, Fraunhofer ISE, the Federal Employment Agency, the World Bank and the United Nations — with methodology notes.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="data">
+<div class="tricolour" aria-hidden="true"><span></span><span></span><span></span></div>
+<header class="site-head">
+  <div class="wrap">
+    <p class="brand"><a href="index.html">Germany in Numbers <small>Deutschland in Zahlen · Independent statistics portal</small></a></p>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="index.html" data-nav="home">Home</a>
+      <a href="population.html" data-nav="population">Population</a>
+      <a href="economy.html" data-nav="economy">Economy</a>
+      <a href="regions.html" data-nav="regions">Länder &amp; Energy</a>
+      <a href="data.html" data-nav="data">Data &amp; Sources</a>
+    </nav>
+    <p class="head-note">Independent, non-official portal. Every figure names its source and year — see <a href="data.html" style="color:#e9a319">Data &amp; Sources</a>.</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="page-head">
+    <p class="eyebrow">Transparency</p>
+    <h1>Data &amp; sources</h1>
+    <p>Every number on this site is a real, published figure. This page lists all twelve sources, explains the methods and the revisions, and states plainly where a figure is rounded, derived or estimated. If a number here is ever corrected by its publisher, this page is where the correction is noted.</p>
+  </div>
+
+  <section class="panel">
+    <h2>Sources</h2>
+    <p class="sub">All figures were collected from the publishers below on 26 November 2026. Click a column heading to sort.</p>
+    <table class="sortable">
+      <thead>
+        <tr><th data-sort="name">Institution</th><th>What it provided</th><th data-sort="year" class="num">Year</th></tr>
+      </thead>
+      <tbody id="sources-body"></tbody>
+    </table>
+    <p class="source-line">External links are not embedded in this offline site; institution names and publication titles above are enough to find each source. Full URLs are recorded in the site's data file (app/data.js).</p>
+  </section>
+
+  <div class="grid-2">
+    <section class="panel">
+      <h2>Methodology notes</h2>
+      <ul class="fact-list">
+        <li><b>Population — two figures.</b> Destatis counts 83.6 million people at 31 December 2024 (2022 census basis). The UN's mid-year estimate for 2024 is 84.6 million. This site uses the Destatis count everywhere; the UN figure is used only for the age structure and median age, where Destatis publishes no equivalent.</li>
+        <li><b>GDP — revised series.</b> The first annual estimate for 2024 (Destatis, January 2025) was €4,305bn with real growth of −0.2%. Destatis revised the national accounts in 2026: the revised 2024 figure is €4,387bn with real growth of 0.0% and GDP per capita of €52,528. This site uses the revised series throughout.</li>
+        <li><b>Manufacturing — two bases.</b> Manufacturing is 19.7% of gross value added (Destatis) and 18.0% of GDP (World Bank). Both are correct; the denominators differ. Each page states which base it uses.</li>
+        <li><b>Unemployment — two measures.</b> Registered unemployment (Federal Employment Agency) was 6.0% in 2024. The survey-based ILO rate was 3.2%. This site uses the registered rate, the headline figure in Germany.</li>
+        <li><b>Electricity — two shares.</b> Renewables were 54.4% of gross electricity consumption (AGEE-Stat, the basis of the 80%-by-2030 target) and 62.7% of net public electricity generation (Fraunhofer ISE). The pages state the basis each time.</li>
+        <li><b>Länder populations.</b> Eleven Länder use exact annual averages from Destatis (BMFTR Table 1.10.2); five are rounded to 0.1 million (Bundesrat / Destatis, 30 Nov 2024) and marked ≈.</li>
+        <li><b>Derived figures.</b> The 15–64 age share (62.9%) is the residual of the two published UN groups. The natural-gas figure (39.3 TWh) is derived from the published 9.5% share of the mix. Both are labelled as derived where shown.</li>
+      </ul>
+    </section>
+    <section class="panel">
+      <h2>About this site</h2>
+      <p><strong>Germany in Numbers</strong> is an independent statistics portal built to make one country's official figures readable in one place. It is not affiliated with Destatis, the Federal Statistical Office, or any government body, and it does not copy any official site's design, name or branding.</p>
+      <p>The site is a static, offline-first publication: five pages, charts drawn as inline SVG from the published figures, and interactive controls (tabs, sortable tables, filters, unit switchers) that all run locally in the browser. No tracking, no external requests, no fonts downloaded from anywhere.</p>
+      <p><strong>Reference year:</strong> 2024 for headline figures; 2025 where a 2025 value has been published (population trend, GDP, renewables share).</p>
+      <p><strong>Last checked:</strong> 26 November 2026.</p>
+      <p><button type="button" class="btn ghost" data-copy="Germany in Numbers — Germany, 2024: population 83.6m (Destatis); GDP €4,387bn (Destatis, revised series); renewables 54.4% of gross electricity consumption (AGEE-Stat).">Copy citation</button></p>
+    </section>
+  </div>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <span>Germany in Numbers — an independent statistics portal. Not affiliated with Destatis or any government body.</span>
+    <span>Figures: 2024 unless stated · <a href="data.html">Sources &amp; methodology</a></span>
+  </div>
+</footer>
+
+<script src="data.js"></script>
+<script src="charts.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Population — Germany in Numbers</title>
+<meta name="description" content="Germany's population: 83.6 million people in 2024, the trend since 2016, age structure, life expectancy and the five largest Länder.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="population">
+<div class="tricolour" aria-hidden="true"><span></span><span></span><span></span></div>
+<header class="site-head">
+  <div class="wrap">
+    <p class="brand"><a href="index.html">Germany in Numbers <small>Deutschland in Zahlen · Independent statistics portal</small></a></p>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="index.html" data-nav="home">Home</a>
+      <a href="population.html" data-nav="population">Population</a>
+      <a href="economy.html" data-nav="economy">Economy</a>
+      <a href="regions.html" data-nav="regions">Länder &amp; Energy</a>
+      <a href="data.html" data-nav="data">Data &amp; Sources</a>
+    </nav>
+    <p class="head-note">Independent, non-official portal. Every figure names its source and year — see <a href="data.html" style="color:#e9a319">Data &amp; Sources</a>.</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="page-head">
+    <p class="eyebrow">People · Destatis &amp; United Nations</p>
+    <h1>Population: 83.6 million — and getting older</h1>
+    <p>Germany's population reached 83.6 million at the end of 2024, a new high on the 2022 census basis. Growth has been steady since 2016, but the age structure tells the bigger story: nearly one person in four is now 65 or older.</p>
+  </div>
+
+  <section class="kpi-grid" aria-label="Population indicators" style="grid-template-columns:repeat(4,1fr)">
+    <div class="kpi featured">
+      <div class="k-label">Population</div>
+      <div class="k-value">83.6m</div>
+      <div class="k-detail">31 December 2024</div>
+      <div class="k-source">Source: Destatis, 2024</div>
+    </div>
+    <div class="kpi">
+      <div class="k-label">Median age</div>
+      <div class="k-value">46.3 yrs</div>
+      <div class="k-detail">One of the oldest populations in Europe</div>
+      <div class="k-source">Source: UN World Population Prospects, 2024</div>
+    </div>
+    <div class="kpi">
+      <div class="k-label">Aged 65+</div>
+      <div class="k-value">23.2%</div>
+      <div class="k-detail">About 1 in 4 people · 0–14: 13.9%</div>
+      <div class="k-source">Source: UN World Population Prospects, 2024</div>
+    </div>
+    <div class="kpi">
+      <div class="k-label">Life expectancy</div>
+      <div class="k-value">83.2 / 78.5</div>
+      <div class="k-detail">Years at birth: women / men</div>
+      <div class="k-source">Source: Destatis country profile, 2024</div>
+    </div>
+  </section>
+
+  <div class="tabs" role="tablist" aria-label="Population views">
+    <button type="button" data-tab-group="pop" data-tab="trend" class="active" role="tab" aria-selected="true">Population trend</button>
+    <button type="button" data-tab-group="pop" data-tab="age" role="tab" aria-selected="false">Age structure</button>
+  </div>
+
+  <section class="panel" data-panel-group="pop" data-panel="trend">
+    <h2>Population trend, 2016–2025</h2>
+    <p class="sub">Million people. The series is on the 2022 census basis; 2023 dips slightly before growth resumes.</p>
+    <div class="chart-box" data-chart="population-trend"></div>
+    <p class="source-line">Source: Destatis, population update via Federal Health Reporting (gbe-bund.de), 2022 census basis. Values: 2016: 82.17m · 2021: 83.16m · 2022: 83.24m · 2023: 83.12m · 2024: 83.46m · 2025: 83.58m.</p>
+  </section>
+
+  <section class="panel" data-panel-group="pop" data-panel="age" hidden>
+    <h2>Age structure, 2024</h2>
+    <p class="sub">Share of the population by age group. The 15–64 figure is the residual of the two published groups.</p>
+    <div class="chart-box" data-chart="age-structure"></div>
+    <p class="source-line">Source: UN World Population Prospects 2024 (via populationpyramid.net). Median age 46.3 years; life expectancy at birth 83.2 years (women) and 78.5 years (men) — Destatis Statistical Country Profile, 2024.</p>
+    <p>What it means: with 23.2% of the population over 64 and only 13.9% under 15, Germany has one of the highest old-age dependency ratios in the world — about 37 people aged 65+ for every 100 people of working age. Pensions, healthcare and the labour market are all shaped by this shift.</p>
+  </section>
+
+  <div class="grid-2">
+    <section class="panel">
+      <h2>The five largest Länder</h2>
+      <p class="sub">Population 2024. North Rhine-Westphalia alone holds more people than many EU countries.</p>
+      <table class="sortable">
+        <thead>
+          <tr><th data-sort="name">Land</th><th data-sort="pop" class="num">Population</th><th data-sort="share" class="num">Share</th></tr>
+        </thead>
+        <tbody id="pop-laender-body"></tbody>
+      </table>
+      <p class="source-line">Source: Destatis regional structural data (BMFTR Table 1.10.2), 2024. Click a column heading to sort. <a href="regions.html">Full table of all 16 Länder →</a></p>
+    </section>
+    <section class="panel">
+      <h2>Reading the numbers</h2>
+      <p class="sub">Why two population figures exist for 2024.</p>
+      <p>You may see 84.6 million quoted for Germany in 2024. That is the United Nations' mid-year estimate (World Population Prospects 2024), which still used the pre-census trend. Destatis — the Federal Statistical Office — revised the count down after Census 2022: <strong>83.6 million at 31 December 2024</strong>. This site uses the Destatis figure everywhere, because it is the national office's own count.</p>
+      <p>Germany is the most populous country in the European Union: 83.5 million people are 18.5% of the EU population (Eurostat, 2024).</p>
+      <p><a href="data.html">Methodology notes →</a></p>
+    </section>
+  </div>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <span>Germany in Numbers — an independent statistics portal. Not affiliated with Destatis or any government body.</span>
+    <span>Figures: 2024 unless stated · <a href="data.html">Sources &amp; methodology</a></span>
+  </div>
+</footer>
+
+<script src="data.js"></script>
+<script src="charts.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Länder &amp; Energy — Germany in Numbers</title>
+<meta name="description" content="Germany's 16 Länder compared — population, share and GDP — and the Energiewende: renewables at 54.4% of electricity in 2024, wind the No. 1 source.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="regions">
+<div class="tricolour" aria-hidden="true"><span></span><span></span><span></span></div>
+<header class="site-head">
+  <div class="wrap">
+    <p class="brand"><a href="index.html">Germany in Numbers <small>Deutschland in Zahlen · Independent statistics portal</small></a></p>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="index.html" data-nav="home">Home</a>
+      <a href="population.html" data-nav="population">Population</a>
+      <a href="economy.html" data-nav="economy">Economy</a>
+      <a href="regions.html" data-nav="regions">Länder &amp; Energy</a>
+      <a href="data.html" data-nav="data">Data &amp; Sources</a>
+    </nav>
+    <p class="head-note">Independent, non-official portal. Every figure names its source and year — see <a href="data.html" style="color:#e9a319">Data &amp; Sources</a>.</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="page-head">
+    <p class="eyebrow">Regions · Destatis &amp; Fraunhofer ISE</p>
+    <h1>Länder &amp; Energy: 16 states, one Energiewende</h1>
+    <p>Three Länder — North Rhine-Westphalia, Bavaria and Baden-Württemberg — hold half of Germany's people and more than half of its GDP. At the same time the whole country is rewiring its power supply: renewables passed half of electricity use in 2024 and are heading for at least 80% by 2030.</p>
+  </div>
+
+  <section class="panel">
+    <h2>All 16 Länder, 2024</h2>
+    <p class="sub">Filter by region group or search by name or capital. Click any column heading to sort.</p>
+    <div class="filters">
+      <label for="land-group">Region group</label>
+      <select id="land-group">
+        <option value="all">All 16 Länder</option>
+        <option value="West">West (former FRG)</option>
+        <option value="East">East (former GDR)</option>
+        <option value="City-state">City-states</option>
+      </select>
+      <label for="land-search">Search</label>
+      <input type="search" id="land-search" placeholder="Land or capital, e.g. Kiel" aria-label="Search Länder">
+    </div>
+    <table class="sortable">
+      <thead>
+        <tr>
+          <th data-sort="name">Land</th>
+          <th>Capital</th>
+          <th data-sort="pop" class="num">Population</th>
+          <th data-sort="share" class="num">Share</th>
+          <th data-sort="gdp" class="num">GDP (€bn)</th>
+          <th>Group</th>
+        </tr>
+      </thead>
+      <tbody id="laender-body"></tbody>
+    </table>
+    <p class="count-line" id="laender-count">Showing 16 of 16 Länder.</p>
+    <p class="source-line">Sources: population — Destatis regional structural data (BMFTR Table 1.10.2, annual averages 2024); populations marked ≈ are rounded to 0.1m (Bundesrat / Destatis, 30 Nov 2024). GDP by Land — VGR der Länder 2024, shown for the three largest economies only (Länder total €4,329bn); “—” means not shown in this table, not zero. Sorting treats “—” as lowest.</p>
+  </section>
+
+  <div class="grid-2">
+    <section class="panel">
+      <h2>Electricity mix, 2024</h2>
+      <p class="sub">Net public electricity generation. Wind overtook every other source; coal keeps falling.</p>
+      <div class="switcher" role="group" aria-label="Units for the electricity mix">
+        <button type="button" data-energy-toggle="twh" class="active">Terawatt hours</button>
+        <button type="button" data-energy-toggle="share">Share of generation</button>
+      </div>
+      <div class="chart-box" id="energy-mix-chart" data-chart="energy-mix" data-mode="twh"></div>
+      <p class="legend"><span><span class="sw" style="background:#2e7d5b"></span>Renewable</span><span><span class="sw" style="background:#7d94a6"></span>Fossil</span></p>
+      <p class="source-line">Source: Fraunhofer ISE, press release 3 January 2025 (Energy-Charts). Renewables totalled 275.2 TWh — 62.7% of net public generation. Grid load was 462 TWh; net electricity imports were 24.9 TWh. Gas is ≈9.5% of the mix (TWh derived from that share).</p>
+    </section>
+
+    <section class="panel">
+      <h2>Renewables share, 2021–2025</h2>
+      <p class="sub">Share of gross electricity consumption. The 2030 target is at least 80%.</p>
+      <div class="chart-box" data-chart="renewables-trend"></div>
+      <p class="source-line">Source: AGEE-Stat / BMWK (2021–2024); 2025: Federal Environment Agency, press release 42/2025. Values: 2021: 41.7% · 2023: 52.5% · 2024: 54.4% · 2025: 55.1%. The 2022 value is not shown because no verified figure from this series was available.</p>
+      <ul class="fact-list">
+        <li><b>Wind: 136.4 TWh (33%)</b> — the single largest source of electricity in 2024.</li>
+        <li><b>Solar: 72.2 TWh</b> generated, 59.8 TWh fed into the grid (+18% on 2023).</li>
+        <li><b>Coal: lignite −8.4%, hard coal −27.6%</b> on 2023 — the fastest fall in the mix.</li>
+        <li><b>Batteries: 8.6 → 12.1 GW</b> of installed capacity during 2024.</li>
+      </ul>
+    </section>
+  </div>
+
+  <section class="panel">
+    <h2>The Energiewende in six dates</h2>
+    <p class="sub">From the first feed-in law to the 2045 climate-neutrality target.</p>
+    <ul class="milestones">
+      <li><span class="yr">2000</span><span>Renewable Energy Sources Act (EEG) comes into force; renewables are about 6% of electricity.</span></li>
+      <li><span class="yr">2011</span><span>After Fukushima, Germany decides to phase out nuclear power.</span></li>
+      <li><span class="yr">2023</span><span>Last three nuclear plants shut down in April — 2024 is the first full year without nuclear electricity since 1962 (Fraunhofer ISE).</span></li>
+      <li><span class="yr">2024</span><span>Renewables reach 54.4% of gross electricity consumption and 62.7% of net public generation — both records.</span></li>
+      <li><span class="yr">2030</span><span>Target: at least 80% of gross electricity consumption from renewables (AGEE-Stat / DNS indicator 7.2.b).</span></li>
+      <li><span class="yr">2045</span><span>Target: a climate-neutral Germany (Federal Climate Change Act).</span></li>
+    </ul>
+    <p class="source-line">Targets: AGEE-Stat / Federal Ministry for Economic Affairs and the Federal Climate Change Act. See <a href="data.html">Data &amp; Sources</a>.</p>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <span>Germany in Numbers — an independent statistics portal. Not affiliated with Destatis or any government body.</span>
+    <span>Figures: 2024 unless stated · <a href="data.html">Sources &amp; methodology</a></span>
+  </div>
+</footer>
+
+<script src="data.js"></script>
+<script src="charts.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
